@@ -8,7 +8,7 @@
 const char* ssid = "ani_bedroom";
 const char* password = "anyanya_";
 
-IPAddress local_IP(192, 168, 188, 50);
+IPAddress local_IP(192, 168, 188, 51);
 IPAddress gateway(192, 168, 188, 1);
 IPAddress subnet(255, 255, 255, 0);
 
@@ -25,7 +25,8 @@ WebServer server(80);
 // =========================
 
 const int gpioPin = 1;
-const int buttonPin = 2;
+const int buttonPin = 5;
+const int fakeGndPin = 7;
 
 bool relayState = false;
 
@@ -161,6 +162,9 @@ void setup() {
 
   // Relay
   pinMode(gpioPin, OUTPUT_OPEN_DRAIN);
+  pinMode(fakeGndPin, OUTPUT);
+  digitalWrite(fakeGndPin, LOW);
+  
 
   relayState = false;
   digitalWrite(gpioPin, LOW);
