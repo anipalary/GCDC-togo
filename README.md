@@ -1,5 +1,5 @@
 <h2>The idea is next:</h2>
-I doubleclick .gcode file after exporting from slicer, my 3Dprinter(ender3) turning on with relay, file being send to it over wifi, printing being started, after finishing relay turning printer off, all without me touching or even watching.
+I doubleclick .gcode file after exporting it from slicer, my 3Dprinter(ender3) turning on with relay, file being send to it over wifi, printing being started, after finishing relay turning printer off, all without me touching or even watching.
 
 <h3>python code</h3>
 This folder contains a terminal program, that should be set as default for .gcode files.<br>
