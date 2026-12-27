@@ -8,9 +8,9 @@ Also there is a bash and batch scripts for compiling executable as --one-file.<b
 
 <h3>platformio code</h3>
 This folder contains code for esp32-c3, that controls relay.
-<br><br>
-Wifi and IP parameters for relay should be edited in code directly.<br>Ip's and time coefficent(how longer wait then said in gcode file(mostly printing takes longer)) are in .txt files in same folder as executable file.
 
 <h3>dot-local</h3> is a folder with configs for kde, is client being used on linux. Should be placed in "~/.local"
+<br><br>
+Wifi and IP parameters for relay should be edited in code directly.<br>Ip's and time coefficent(how longer wait then said in gcode file(mostly printing takes longer)) are in .txt files in same folder as executable file.
 <h2>Release .zip</h2>
 contains both .exe and linux executable for amd64 linux compilet on debian.
