@@ -10,7 +10,7 @@ ip_printer = ""
 ip_relay = ""
 
 #gcode = "C:\\Users\\anipalary\\Desktop\\1.gcode"
-#gcode = "/home/anipalary/Desktop/GCDC-togo-main/1.gcode"
+#gcode = "/mnt/nvme0n1p3/Users/anipalary/Desktop/1.gcode"
 gcode = sys.argv[1]
 
 if getattr(sys, "frozen", False):
@@ -31,6 +31,8 @@ with open(script_dir / "printer.txt", "r") as file:
 with open(script_dir / "relay.txt", "r") as file:
     for line in file:
         ip_relay = line.strip("\n").strip(" ")
+
+
 
 strnum = 0
 with open(gcode, "r") as file:
