@@ -1,1 +1,1 @@
-pyinstaller --icon ico.ico -F gcdc-togo.py
+python -m PyInstaller --icon ico.ico -F gcdc-togo.py
