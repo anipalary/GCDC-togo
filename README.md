@@ -18,7 +18,8 @@ Also there is a bash and batch scripts for compiling executable as --one-file.<b
 <h3>platformio code</h3>
 This folder contains code for esp32-c3, that controls relay.
 
-<h3>dot-local</h3> is a folder with configs for kde, if client being used on linux. Should be placed in "~/.local"
+<h3>dot-local</h3> is a folder with configs for kde, if client being used on linux. Should be placed in "~/.local"<br>
+Change Exec and Icon lines according to where you placed 'em.
 <br><br>
 Wifi and IP parameters for relay should be edited in code directly.<br>Ip's and time coefficent(how longer wait then said in gcode file(mostly printing takes longer)) are in .txt files in same folder as executable file.
 <br><br>
