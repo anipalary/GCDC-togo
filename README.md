@@ -13,7 +13,7 @@ I doubleclick .gcode file after exporting it from slicer, my 3Dprinter(ender3) t
 <h3>python code</h3>
 This folder contains a terminal program, that should be set as default for .gcode files.<br>
 Also there is a bash and batch scripts for compiling executable as --one-file.<br>
-"_install" folder concains bash and batch for instaling "requests" library and pyinstaller, in case if you don't have it.
+"_install" folder contains bash and batch for instaling "requests" library and pyinstaller, in case if you don't have it.
 
 <h3>platformio code</h3>
 This folder contains code for esp32-c3, that controls relay.
