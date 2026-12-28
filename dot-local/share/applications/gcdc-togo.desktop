@@ -1,7 +1,7 @@
 [Desktop Entry]
 Exec='/mnt/nvme0n1p3/Program Files/GCDC-togo/gcdc-togo'
 MimeType=text/x.gcode;
-Name=gcdc-togo Files/GCDC-togo/gcdc-togo'
+Name=gcdc-togo
 Icon=/mnt/nvme0n1p3/Program Files/GCDC-togo/python code/ico.ico
 Terminal=true
 NoDisplay=false
